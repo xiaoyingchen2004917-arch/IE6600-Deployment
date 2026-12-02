@@ -10,7 +10,7 @@ st.write(
     "variables, not a hardcoded key."
 )
 
-BUCKET_NAME = "ie6600-azim-2026"  # <-- replace with your own S3 bucket from Session 6
+BUCKET_NAME = "ie6600xiaoyingchen"  # <-- replace with your own S3 bucket from Session 6
 FILE_KEY = "IE6600_Session06_Practice_Dataset.csv"
 
 
